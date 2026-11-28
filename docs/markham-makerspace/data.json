@@ -3,9 +3,29 @@
   "location_name": "Markham Makerspace",
   "template": "makerspace",
   "shift_boundary": "13:00",
-  "fetch_timestamp": "2026-11-28T09:40:47.423614+00:00",
+  "fetch_timestamp": "2026-11-28T20:33:43.293463+00:00",
   "date": "2026-11-28",
-  "space_bookings": [],
+  "space_bookings": [
+    {
+      "bookId": "6f6fb80c2606",
+      "id": 17680289,
+      "eid": 35142,
+      "cid": 7245,
+      "lid": 3430,
+      "fromDate": "2026-11-28T13:00:00-05:00",
+      "toDate": "2026-11-28T17:30:00-05:00",
+      "created": "2026-11-28T13:06:20-05:00",
+      "firstName": "Ian",
+      "lastName": "Galendez",
+      "email": "ianmg@yorku.ca",
+      "account": "ianmg@yorku.ca",
+      "status": "Mediated Tentative",
+      "location_name": "Markham Library Makerspace",
+      "category_name": "3D Printers",
+      "item_name": "Prusa Core One #1 \"Gipsy Danger\"",
+      "event": null
+    }
+  ],
   "equipment_bookings": [],
   "appointments": [],
   "teaching_events": []

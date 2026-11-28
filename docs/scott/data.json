@@ -3,7 +3,7 @@
   "location_name": "Scott Media Lab",
   "template": "media-lab",
   "shift_boundary": null,
-  "fetch_timestamp": "2026-11-28T09:40:46.057344+00:00",
+  "fetch_timestamp": "2026-11-28T20:33:41.338687+00:00",
   "date": "2026-11-28",
   "space_bookings": [
     {
@@ -109,6 +109,26 @@
       "item_name": "Canon EOS R50-V",
       "event": null,
       "barcode": "39007054936182"
+    },
+    {
+      "bookId": "1444267b1ef1",
+      "id": 406528,
+      "eid": 26364,
+      "cid": 8149,
+      "lid": 2632,
+      "fromDate": "2026-11-29T14:00:00-05:00",
+      "toDate": "2026-11-29T19:00:00-05:00",
+      "created": "2026-11-28T10:54:42-05:00",
+      "firstName": "Dominique",
+      "lastName": "Oblitey",
+      "email": "doblitey@my.yorku.ca",
+      "account": "doblitey@my.yorku.ca",
+      "status": "Confirmed",
+      "location_name": "Scott Library Making & Media Creation Lab",
+      "category_name": "Tripods",
+      "item_name": "Manfrotto BeFree Advanced, Travel Tripod",
+      "event": null,
+      "barcode": "39007054933395"
     },
     {
       "bookId": "fdc312d92eab",
@@ -377,6 +397,26 @@
       "item_name": "Canon EOS R50",
       "event": null,
       "barcode": "39007054932249"
+    },
+    {
+      "bookId": "1444267b1ef1",
+      "id": 406527,
+      "eid": 24203,
+      "cid": 8146,
+      "lid": 2632,
+      "fromDate": "2026-11-29T14:00:00-05:00",
+      "toDate": "2026-11-30T17:00:00-05:00",
+      "created": "2026-11-28T10:54:42-05:00",
+      "firstName": "Dominique",
+      "lastName": "Oblitey",
+      "email": "doblitey@my.yorku.ca",
+      "account": "doblitey@my.yorku.ca",
+      "status": "Confirmed",
+      "location_name": "Scott Library Making & Media Creation Lab",
+      "category_name": "Lighting",
+      "item_name": "Neewer Single Panel Lighting Kit",
+      "event": null,
+      "barcode": "39007054931316"
     },
     {
       "bookId": "74e46d90ebd2",
