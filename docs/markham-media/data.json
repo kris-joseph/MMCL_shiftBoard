@@ -3,7 +3,7 @@
   "location_name": "Markham Media Lab",
   "template": "media-lab",
   "shift_boundary": "13:00",
-  "fetch_timestamp": "2026-11-29T05:28:54.173447+00:00",
+  "fetch_timestamp": "2026-11-29T09:43:44.699844+00:00",
   "date": "2026-11-29",
   "space_bookings": [
     {
@@ -701,6 +701,26 @@
       "item_name": "Canon EOS R50",
       "event": null,
       "barcode": "39007054931621"
+    },
+    {
+      "bookId": "09db04ee69ce",
+      "id": 406633,
+      "eid": 36687,
+      "cid": 7828,
+      "lid": 3432,
+      "fromDate": "2026-11-30T09:30:00-05:00",
+      "toDate": "2026-12-07T18:30:00-05:00",
+      "created": "2026-11-29T04:05:15-05:00",
+      "firstName": "Devayu",
+      "lastName": "Pawa",
+      "email": "dpawa@my.yorku.ca",
+      "account": "dpawa@my.yorku.ca",
+      "status": "Confirmed",
+      "location_name": "Markham Library Media Creation Studios and Equipment",
+      "category_name": "Cameras",
+      "item_name": "Canon EOS R50-V",
+      "event": null,
+      "barcode": "39007052957073"
     }
   ],
   "appointments": [],
