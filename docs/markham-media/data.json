@@ -3,7 +3,7 @@
   "location_name": "Markham Media Lab",
   "template": "media-lab",
   "shift_boundary": "13:00",
-  "fetch_timestamp": "2026-11-29T09:43:44.699844+00:00",
+  "fetch_timestamp": "2026-11-29T20:53:08.208279+00:00",
   "date": "2026-11-29",
   "space_bookings": [
     {
@@ -41,13 +41,35 @@
       "lastName": "Nguyen",
       "email": "kyokn13@my.yorku.ca",
       "account": "kyokn13@my.yorku.ca",
-      "status": "Mediated Approved",
+      "status": "Cancelled by User",
       "location_name": "Markham Library Media Creation Studios and Equipment",
       "category_name": "Video Studios",
       "item_name": "Video and Photo Studio (Rm 3060H)",
       "event": null,
       "check_in_code": "6R57",
+      "cancelled": "2026-11-29T15:25:27+00:00",
       "exchange_id": "AAMkADdhM2NmYjVhLTg0MWEtNDI5Mi05NjU4LTg5MmM4NzBjMzAyYgBGAAAAAAC5PdeYnXM3SIYuZCMvF6gWBwBH34X_zHuIQZyVVKGzvHhAAAZJ0DptAABH34X_zHuIQZyVVKGzvHhAAAbUZOY3AAA="
+    },
+    {
+      "bookId": "337bbd02a8b0",
+      "id": 17688709,
+      "eid": 30723,
+      "cid": 7467,
+      "lid": 3432,
+      "fromDate": "2026-11-29T14:30:00-05:00",
+      "toDate": "2026-11-29T17:00:00-05:00",
+      "created": "2026-11-29T14:06:32-05:00",
+      "firstName": "Sandy",
+      "lastName": "Chan",
+      "email": "sdychan@yorku.ca",
+      "account": "sdychan@yorku.ca",
+      "status": "Mediated Approved",
+      "location_name": "Markham Library Media Creation Studios and Equipment",
+      "category_name": "Editing Studios",
+      "item_name": "Editing and Music Studio #3 (Rm 3060E)",
+      "event": null,
+      "check_in_code": "U7B",
+      "exchange_id": "AAMkADdhM2NmYjVhLTg0MWEtNDI5Mi05NjU4LTg5MmM4NzBjMzAyYgBGAAAAAAC5PdeYnXM3SIYuZCMvF6gWBwBH34X_zHuIQZyVVKGzvHhAAAZJ0DpwAABH34X_zHuIQZyVVKGzvHhAAAbazSUEAAA="
     }
   ],
   "equipment_bookings": [
