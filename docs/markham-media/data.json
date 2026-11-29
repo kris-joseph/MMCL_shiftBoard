@@ -3,7 +3,7 @@
   "location_name": "Markham Media Lab",
   "template": "media-lab",
   "shift_boundary": "13:00",
-  "fetch_timestamp": "2026-11-29T01:45:10.358572+00:00",
+  "fetch_timestamp": "2026-11-29T05:28:54.173447+00:00",
   "date": "2026-11-29",
   "space_bookings": [
     {
@@ -622,26 +622,6 @@
       "barcode": "39007054932652"
     },
     {
-      "bookId": "f76a8bd75d6e",
-      "id": 401497,
-      "eid": 33827,
-      "cid": 7832,
-      "lid": 3432,
-      "fromDate": "2026-11-28T11:00:00-05:00",
-      "toDate": "2026-12-05T17:30:00-05:00",
-      "created": "2026-11-17T10:12:46-05:00",
-      "firstName": "Josue",
-      "lastName": "Imbacuan Vecino",
-      "email": "josue78@my.yorku.ca",
-      "account": "josue78@my.yorku.ca",
-      "status": "Confirmed",
-      "location_name": "Markham Library Media Creation Studios and Equipment",
-      "category_name": "Camera Lenses",
-      "item_name": "Canon RF 10mm-18mm",
-      "event": null,
-      "barcode": "39007054931084"
-    },
-    {
       "bookId": "fffb00e225af",
       "id": 405830,
       "eid": 32501,
@@ -680,6 +660,27 @@
       "item_name": "Meta Quest 3",
       "event": null,
       "barcode": "39007054931704"
+    },
+    {
+      "bookId": "f76a8bd75d6e",
+      "id": 401497,
+      "eid": 33827,
+      "cid": 7832,
+      "lid": 3432,
+      "fromDate": "2026-11-28T11:00:00-05:00",
+      "toDate": "2026-12-05T17:30:00-05:00",
+      "created": "2026-11-17T10:12:46-05:00",
+      "firstName": "Josue",
+      "lastName": "Imbacuan Vecino",
+      "email": "josue78@my.yorku.ca",
+      "account": "josue78@my.yorku.ca",
+      "status": "Cancelled by System",
+      "location_name": "Markham Library Media Creation Studios and Equipment",
+      "category_name": "Camera Lenses",
+      "item_name": "Canon RF 10mm-18mm",
+      "event": null,
+      "barcode": "39007054931084",
+      "cancelled": "2026-11-29T04:02:09+00:00"
     },
     {
       "bookId": "ea7a9a0b0eff",
