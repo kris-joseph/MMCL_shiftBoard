@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Scott Media Lab - Dashboard</title>
-    <link rel="stylesheet" href="../static/style.css?v=1796590513">
+    <link rel="stylesheet" href="../static/style.css?v=1796590804">
     <meta name="description" content="Staff dashboard for Scott Media Lab showing today's bookings, equipment loans, and schedules">
     <meta http-equiv="refresh" content="300"> </head>
 <body>
@@ -17,7 +17,7 @@
             </div>
             <div class="header-meta">
                 <div class="current-date">Sunday, December 06, 2026</div>
-                <div class="last-updated">Last updated: 3:55 PM</div>
+                <div class="last-updated">Last updated: 4:00 PM</div>
             </div>
         </div>
     </header>
@@ -61,7 +61,7 @@
                 <div class="timeline-count">9</div>
                 <div class="timeline-hour-label">2PM</div>
             </div>
-            <div class="timeline-hour ">
+            <div class="timeline-hour past">
                 <div class="timeline-bar" style="height: 86.95652173913044%;"></div>
                 <div class="timeline-count">20</div>
                 <div class="timeline-hour-label">3PM</div>
@@ -119,11 +119,10 @@
 
 
 
-
-            <div class="hour-group">
+            <div class="hour-group outstanding-group">
                 <div class="hour-group-header" onclick="toggleHourGroup(this)">
                     <div class="hour-group-label">
-                        <span class="hour-group-title">2 PM</span>
+                        <span class="hour-group-title">Still outstanding from earlier today</span>
                         <span class="hour-group-count">5 tasks</span>
                     </div>
                     <span class="hour-group-icon">▼</span>
@@ -646,6 +645,7 @@ Checkout • N...                        </div>
                     </div>
                 </div>
             </div>
+
             <div class="hour-group">
                 <div class="hour-group-header" onclick="toggleHourGroup(this)">
                     <div class="hour-group-label">
@@ -2675,6 +2675,6 @@ Due back • E.A.                        </div>
         </div>
     </footer>
 
-    <script src="../static/dashboard.js?v=1796590513"></script>
+    <script src="../static/dashboard.js?v=1796590804"></script>
 </body>
 </html>
