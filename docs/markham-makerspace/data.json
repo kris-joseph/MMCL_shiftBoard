@@ -3,7 +3,7 @@
   "location_name": "Markham Makerspace",
   "template": "makerspace",
   "shift_boundary": "13:00",
-  "fetch_timestamp": "2026-12-07T02:19:28.037572+00:00",
+  "fetch_timestamp": "2026-12-07T06:01:50.435914+00:00",
   "date": "2026-12-07",
   "space_bookings": [
     {
@@ -118,6 +118,25 @@
       "location_name": "Markham Library Makerspace",
       "category_name": "3D Printers",
       "item_name": "Prusa MK4S #02 \"Eurydice\"",
+      "event": null
+    },
+    {
+      "bookId": "11aea46375d0",
+      "id": 17822515,
+      "eid": 37118,
+      "cid": 8633,
+      "lid": 3430,
+      "fromDate": "2026-12-07T16:30:00-05:00",
+      "toDate": "2026-12-07T17:30:00-05:00",
+      "created": "2026-12-07T00:05:01-05:00",
+      "firstName": "Jesse",
+      "lastName": "Tsang",
+      "email": "jxt24@my.yorku.ca",
+      "account": "jxt24@my.yorku.ca",
+      "status": "Confirmed",
+      "location_name": "Markham Library Makerspace",
+      "category_name": "Laser Cutters",
+      "item_name": "Aeon Mira 9",
       "event": null
     }
   ],

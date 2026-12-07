@@ -3,7 +3,7 @@
   "location_name": "Markham Media Lab",
   "template": "media-lab",
   "shift_boundary": "13:00",
-  "fetch_timestamp": "2026-12-07T02:19:27.839149+00:00",
+  "fetch_timestamp": "2026-12-07T06:01:50.130201+00:00",
   "date": "2026-12-07",
   "space_bookings": [],
   "equipment_bookings": [
@@ -572,26 +572,6 @@
       "barcode": " 39007052956760 "
     },
     {
-      "bookId": "f924b4874874",
-      "id": 409119,
-      "eid": 32511,
-      "cid": 8306,
-      "lid": 3432,
-      "fromDate": "2026-12-06T11:00:00-05:00",
-      "toDate": "2026-12-13T17:30:00-05:00",
-      "created": "2026-12-05T18:51:44-05:00",
-      "firstName": "Yan Tung",
-      "lastName": "Hui",
-      "email": "rhyannah@my.yorku.ca",
-      "account": "rhyannah@my.yorku.ca",
-      "status": "Confirmed",
-      "location_name": "Markham Library Media Creation Studios and Equipment",
-      "category_name": "360 Cameras",
-      "item_name": "Insta360 x4 (8K Action Cam)",
-      "event": null,
-      "barcode": "39007054931118"
-    },
-    {
       "bookId": "104fe1b6e8f1",
       "id": 409129,
       "eid": 36677,
@@ -650,6 +630,27 @@
       "item_name": "Canon EOS R50",
       "event": null,
       "barcode": "39007054931621"
+    },
+    {
+      "bookId": "f924b4874874",
+      "id": 409119,
+      "eid": 32511,
+      "cid": 8306,
+      "lid": 3432,
+      "fromDate": "2026-12-06T11:00:00-05:00",
+      "toDate": "2026-12-13T17:30:00-05:00",
+      "created": "2026-12-05T18:51:44-05:00",
+      "firstName": "Yan Tung",
+      "lastName": "Hui",
+      "email": "rhyannah@my.yorku.ca",
+      "account": "rhyannah@my.yorku.ca",
+      "status": "Cancelled by System",
+      "location_name": "Markham Library Media Creation Studios and Equipment",
+      "category_name": "360 Cameras",
+      "item_name": "Insta360 x4 (8K Action Cam)",
+      "event": null,
+      "barcode": "39007054931118",
+      "cancelled": "2026-12-07T04:02:09+00:00"
     },
     {
       "bookId": "615b1cc1c0fa",
