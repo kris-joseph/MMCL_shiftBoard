@@ -3,9 +3,31 @@
   "location_name": "Markham Media Lab",
   "template": "media-lab",
   "shift_boundary": "13:00",
-  "fetch_timestamp": "2026-12-08T09:42:41.878003+00:00",
+  "fetch_timestamp": "2026-12-08T12:41:56.710870+00:00",
   "date": "2026-12-08",
-  "space_bookings": [],
+  "space_bookings": [
+    {
+      "bookId": "06b1a04edb09",
+      "id": 17845981,
+      "eid": 30723,
+      "cid": 7467,
+      "lid": 3432,
+      "fromDate": "2026-12-08T17:00:00-05:00",
+      "toDate": "2026-12-08T18:30:00-05:00",
+      "created": "2026-12-08T07:22:44-05:00",
+      "firstName": "Sandy",
+      "lastName": "Chan",
+      "email": "sdychan@yorku.ca",
+      "account": "sdychan@yorku.ca",
+      "status": "Mediated Tentative",
+      "location_name": "Markham Library Media Creation Studios and Equipment",
+      "category_name": "Editing Studios",
+      "item_name": "Editing and Music Studio #3 (Rm 3060E)",
+      "event": null,
+      "check_in_code": "KW5",
+      "exchange_id": "AAMkADdhM2NmYjVhLTg0MWEtNDI5Mi05NjU4LTg5MmM4NzBjMzAyYgBGAAAAAAC5PdeYnXM3SIYuZCMvF6gWBwBH34X_zHuIQZyVVKGzvHhAAAZJ0DpwAABH34X_zHuIQZyVVKGzvHhAAAbfkd1EAAA="
+    }
+  ],
   "equipment_bookings": [
     {
       "bookId": "c0da55a59946",
