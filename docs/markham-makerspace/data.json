@@ -3,9 +3,29 @@
   "location_name": "Markham Makerspace",
   "template": "makerspace",
   "shift_boundary": "13:00",
-  "fetch_timestamp": "2026-12-09T09:29:33.038730+00:00",
+  "fetch_timestamp": "2026-12-09T14:03:18.887289+00:00",
   "date": "2026-12-09",
-  "space_bookings": [],
+  "space_bookings": [
+    {
+      "bookId": "a020865722eb",
+      "id": 17850411,
+      "eid": 30724,
+      "cid": 7245,
+      "lid": 3430,
+      "fromDate": "2026-12-08T11:30:00-05:00",
+      "toDate": "2026-12-09T18:30:00-05:00",
+      "created": "2026-12-08T11:44:07-05:00",
+      "firstName": "JACOB",
+      "lastName": "TUROLA",
+      "email": "jturola@yorku.ca",
+      "account": "102124161",
+      "status": "Mediated Approved",
+      "location_name": "Markham Library Makerspace",
+      "category_name": "3D Printers",
+      "item_name": "Prusa Mini #01 \"Killer Queen\"",
+      "event": null
+    }
+  ],
   "equipment_bookings": [],
   "appointments": [],
   "teaching_events": []
