@@ -3,7 +3,7 @@
   "location_name": "Markham Makerspace",
   "template": "makerspace",
   "shift_boundary": "13:00",
-  "fetch_timestamp": "2026-12-10T12:51:12.786689+00:00",
+  "fetch_timestamp": "2026-12-10T16:14:38.236450+00:00",
   "date": "2026-12-10",
   "space_bookings": [
     {
@@ -19,11 +19,12 @@
       "lastName": "Ferdinands",
       "email": "jsferdin@yorku.ca",
       "account": "jsferdin@yorku.ca",
-      "status": "Confirmed",
+      "status": "Cancelled by User",
       "location_name": "Markham Library Makerspace",
       "category_name": "Laser Cutters",
       "item_name": "Aeon Mira 9",
-      "event": null
+      "event": null,
+      "cancelled": "2026-12-10T15:26:49+00:00"
     },
     {
       "bookId": "459db2e5023a",
