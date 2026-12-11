@@ -3,7 +3,7 @@
   "location_name": "Scott Media Lab",
   "template": "media-lab",
   "shift_boundary": null,
-  "fetch_timestamp": "2026-12-11T06:16:20.426098+00:00",
+  "fetch_timestamp": "2026-12-11T13:33:37.747594+00:00",
   "date": "2026-12-11",
   "space_bookings": [],
   "equipment_bookings": [
@@ -2013,6 +2013,26 @@
   ],
   "appointments": [],
   "teaching_events": [
+    {
+      "bookId": "fd66b7f4cc5f",
+      "id": 17902975,
+      "eid": 32791,
+      "cid": 6572,
+      "lid": 3458,
+      "fromDate": "2026-12-11T09:00:00-05:00",
+      "toDate": "2026-12-11T10:00:00-05:00",
+      "created": "2026-12-11T08:10:14-05:00",
+      "firstName": "Samantha",
+      "lastName": "McWilliams",
+      "email": "sammcwil@yorku.ca",
+      "account": "sammcwil@yorku.ca",
+      "status": "Confirmed",
+      "location_name": "Scott Library Staff Spaces and Classrooms",
+      "category_name": "Staff Meeting Rooms",
+      "item_name": "Scott 108C - Meeting Room",
+      "event": null,
+      "exchange_id": "AAMkADdhM2NmYjVhLTg0MWEtNDI5Mi05NjU4LTg5MmM4NzBjMzAyYgBGAAAAAAC5PdeYnXM3SIYuZCMvF6gWBwBH34X_zHuIQZyVVKGzvHhAAAZJ0Dp8AABH34X_zHuIQZyVVKGzvHhAAAbhkRlVAAA="
+    },
     {
       "bookId": "2e1fd369ae57",
       "id": 17897076,
