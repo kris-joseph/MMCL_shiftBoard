@@ -3,7 +3,7 @@
   "location_name": "Scott Media Lab",
   "template": "media-lab",
   "shift_boundary": null,
-  "fetch_timestamp": "2026-12-14T04:01:35.966197+00:00",
+  "fetch_timestamp": "2026-12-14T12:18:48.496531+00:00",
   "date": "2026-12-14",
   "space_bookings": [
     {
@@ -25,6 +25,26 @@
       "item_name": "Scott 207C - Audio Recording Booth",
       "event": null,
       "check_in_code": "2XFE"
+    },
+    {
+      "bookId": "0ee6bcf9e525",
+      "id": 17938025,
+      "eid": 21082,
+      "cid": 5832,
+      "lid": 2632,
+      "fromDate": "2026-12-14T14:00:00-05:00",
+      "toDate": "2026-12-14T16:00:00-05:00",
+      "created": "2026-12-14T00:27:17-05:00",
+      "firstName": "Sahym",
+      "lastName": "Akhtar",
+      "email": "sahym@my.yorku.ca",
+      "account": "sahym@my.yorku.ca",
+      "status": "Mediated Tentative",
+      "location_name": "Scott Library Making & Media Creation Lab",
+      "category_name": "VR Rooms",
+      "item_name": "Scott 203C - VR/Podcasting Room",
+      "event": null,
+      "check_in_code": "Q7T"
     },
     {
       "bookId": "c942e37b64c0",
