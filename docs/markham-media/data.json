@@ -3,8 +3,8 @@
   "location_name": "Markham Media Lab",
   "template": "media-lab",
   "shift_boundary": "13:00",
-  "fetch_timestamp": "2026-12-15T21:03:34.068923+00:00",
-  "date": "2026-12-15",
+  "fetch_timestamp": "2026-12-16T06:06:23.985610+00:00",
+  "date": "2026-12-16",
   "space_bookings": [
     {
       "bookId": "a267ab107baa",
@@ -26,29 +26,30 @@
       "event": null,
       "check_in_code": "P3ZZ",
       "exchange_id": "AAMkADdhM2NmYjVhLTg0MWEtNDI5Mi05NjU4LTg5MmM4NzBjMzAyYgBGAAAAAAC5PdeYnXM3SIYuZCMvF6gWBwBH34X_zHuIQZyVVKGzvHhAAAZJ0Dp1AABH34X_zHuIQZyVVKGzvHhAAAbhkWIPAAA="
+    },
+    {
+      "bookId": "74646be2c791",
+      "id": 17981240,
+      "eid": 30720,
+      "cid": 7761,
+      "lid": 3432,
+      "fromDate": "2026-12-16T17:00:00-05:00",
+      "toDate": "2026-12-16T18:30:00-05:00",
+      "created": "2026-12-16T00:23:12-05:00",
+      "firstName": "Sariah",
+      "lastName": "Miller",
+      "email": "sariahm@my.yorku.ca",
+      "account": "sariahm@my.yorku.ca",
+      "status": "Mediated Tentative",
+      "location_name": "Markham Library Media Creation Studios and Equipment",
+      "category_name": "Video Studios",
+      "item_name": "Video and Photo Studio (Rm 3060H)",
+      "event": null,
+      "check_in_code": "G3VC",
+      "exchange_id": "AAMkADdhM2NmYjVhLTg0MWEtNDI5Mi05NjU4LTg5MmM4NzBjMzAyYgBGAAAAAAC5PdeYnXM3SIYuZCMvF6gWBwBH34X_zHuIQZyVVKGzvHhAAAZJ0DptAABH34X_zHuIQZyVVKGzvHhAAAbktVKVAAA="
     }
   ],
   "equipment_bookings": [
-    {
-      "bookId": "0e50743b109e",
-      "id": 410636,
-      "eid": 32517,
-      "cid": 7827,
-      "lid": 3432,
-      "fromDate": "2026-12-09T16:58:00-05:00",
-      "toDate": "2026-12-16T18:30:00-05:00",
-      "created": "2026-12-09T15:48:26-05:00",
-      "firstName": "Qi Xin",
-      "lastName": "Zhou",
-      "email": "qixinz@my.yorku.ca",
-      "account": "qixinz@my.yorku.ca",
-      "status": "Checked Out",
-      "location_name": "Markham Library Media Creation Studios and Equipment",
-      "category_name": "VR Headsets",
-      "item_name": "Meta Quest 3",
-      "event": null,
-      "barcode": "39007054931746"
-    },
     {
       "bookId": "f549af7c9c4e",
       "id": 411054,
