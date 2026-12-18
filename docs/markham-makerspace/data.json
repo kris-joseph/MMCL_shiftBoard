@@ -3,7 +3,7 @@
   "location_name": "Markham Makerspace",
   "template": "makerspace",
   "shift_boundary": "13:00",
-  "fetch_timestamp": "2026-12-18T01:35:52.047077+00:00",
+  "fetch_timestamp": "2026-12-18T03:50:59.928526+00:00",
   "date": "2026-12-18",
   "space_bookings": [
     {
@@ -19,11 +19,12 @@
       "lastName": "Froude",
       "email": "klim94@my.yorku.ca",
       "account": "klim94@my.yorku.ca",
-      "status": "Confirmed",
+      "status": "Cancelled by User",
       "location_name": "Markham Library Makerspace",
       "category_name": "Sewing, Textiles and Vinyl",
       "item_name": "Bernette 38 \"Coco\"",
-      "event": null
+      "event": null,
+      "cancelled": "2026-12-18T02:30:50+00:00"
     },
     {
       "bookId": "495de823f582",
