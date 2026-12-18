@@ -3,7 +3,7 @@
   "location_name": "Markham Makerspace",
   "template": "makerspace",
   "shift_boundary": "13:00",
-  "fetch_timestamp": "2026-12-18T03:50:59.928526+00:00",
+  "fetch_timestamp": "2026-12-18T07:38:21.053307+00:00",
   "date": "2026-12-18",
   "space_bookings": [
     {
@@ -25,6 +25,25 @@
       "item_name": "Bernette 38 \"Coco\"",
       "event": null,
       "cancelled": "2026-12-18T02:30:50+00:00"
+    },
+    {
+      "bookId": "65c7ac1caefe",
+      "id": 18005186,
+      "eid": 35142,
+      "cid": 7245,
+      "lid": 3430,
+      "fromDate": "2026-12-18T13:00:00-05:00",
+      "toDate": "2026-12-18T16:30:00-05:00",
+      "created": "2026-12-18T02:12:06-05:00",
+      "firstName": "Pierce",
+      "lastName": "Mossman",
+      "email": "piercem@my.yorku.ca",
+      "account": "piercem@my.yorku.ca",
+      "status": "Mediated Tentative",
+      "location_name": "Markham Library Makerspace",
+      "category_name": "3D Printers",
+      "item_name": "Prusa Core One #1 \"Gipsy Danger\"",
+      "event": null
     },
     {
       "bookId": "495de823f582",
