@@ -3,7 +3,7 @@
   "location_name": "Markham Makerspace",
   "template": "makerspace",
   "shift_boundary": "13:00",
-  "fetch_timestamp": "2026-12-19T20:23:48.654866+00:00",
+  "fetch_timestamp": "2026-12-19T23:14:17.251148+00:00",
   "date": "2026-12-19",
   "space_bookings": [
     {
@@ -23,6 +23,44 @@
       "location_name": "Markham Library Makerspace",
       "category_name": "3D Printers",
       "item_name": "Prusa Core One #1 \"Gipsy Danger\"",
+      "event": null
+    },
+    {
+      "bookId": "81e9d5ff19c8",
+      "id": 18014811,
+      "eid": 35303,
+      "cid": 7245,
+      "lid": 3430,
+      "fromDate": "2026-12-19T17:00:00-05:00",
+      "toDate": "2026-12-19T19:00:00-05:00",
+      "created": "2026-12-19T16:42:58-05:00",
+      "firstName": "Mazen",
+      "lastName": "Al-Ashbi",
+      "email": "mazen200@my.yorku.ca",
+      "account": "mazen200@my.yorku.ca",
+      "status": "Mediated Approved",
+      "location_name": "Markham Library Makerspace",
+      "category_name": "3D Printers",
+      "item_name": "Prusa Core One #3 \"Cherno Alpha\"",
+      "event": null
+    },
+    {
+      "bookId": "81e9d5ff19c8",
+      "id": 18014812,
+      "eid": 35452,
+      "cid": 7245,
+      "lid": 3430,
+      "fromDate": "2026-12-19T17:00:00-05:00",
+      "toDate": "2026-12-19T19:00:00-05:00",
+      "created": "2026-12-19T16:42:58-05:00",
+      "firstName": "Mazen",
+      "lastName": "Al-Ashbi",
+      "email": "mazen200@my.yorku.ca",
+      "account": "mazen200@my.yorku.ca",
+      "status": "Mediated Approved",
+      "location_name": "Markham Library Makerspace",
+      "category_name": "3D Printers",
+      "item_name": "Prusa Core One #4 \"Striker Eureka\"",
       "event": null
     },
     {
