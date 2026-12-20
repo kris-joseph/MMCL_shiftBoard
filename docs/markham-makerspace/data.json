@@ -3,7 +3,7 @@
   "location_name": "Markham Makerspace",
   "template": "makerspace",
   "shift_boundary": "13:00",
-  "fetch_timestamp": "2026-12-20T17:33:23.561658+00:00",
+  "fetch_timestamp": "2026-12-20T20:54:27.423410+00:00",
   "date": "2026-12-20",
   "space_bookings": [
     {
@@ -42,6 +42,25 @@
       "location_name": "Markham Library Makerspace",
       "category_name": "3D Printers",
       "item_name": "Prusa MK4S #02 \"Eurydice\"",
+      "event": null
+    },
+    {
+      "bookId": "ad3277263f11",
+      "id": 18018569,
+      "eid": 31776,
+      "cid": 7722,
+      "lid": 3430,
+      "fromDate": "2026-12-20T15:00:00-05:00",
+      "toDate": "2026-12-20T16:00:00-05:00",
+      "created": "2026-12-20T15:10:09-05:00",
+      "firstName": "Mazen",
+      "lastName": "Al-Ashbi",
+      "email": "mazen200@my.yorku.ca",
+      "account": "mazen200@my.yorku.ca",
+      "status": "Confirmed",
+      "location_name": "Markham Library Makerspace",
+      "category_name": "Soldering Stations",
+      "item_name": "Soldering Station #01",
       "event": null
     },
     {
