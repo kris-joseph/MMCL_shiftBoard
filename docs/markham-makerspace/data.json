@@ -3,7 +3,7 @@
   "location_name": "Markham Makerspace",
   "template": "makerspace",
   "shift_boundary": "13:00",
-  "fetch_timestamp": "2026-12-20T17:29:36.614266+00:00",
+  "fetch_timestamp": "2026-12-20T17:33:23.561658+00:00",
   "date": "2026-12-20",
   "space_bookings": [
     {
@@ -19,7 +19,7 @@
       "lastName": "Liang",
       "email": "will6158@my.yorku.ca",
       "account": "will6158@my.yorku.ca",
-      "status": "Mediated Tentative",
+      "status": "Mediated Approved",
       "location_name": "Markham Library Makerspace",
       "category_name": "3D Printers",
       "item_name": "Prusa XL #2 \"Orochi\"",
@@ -38,7 +38,7 @@
       "lastName": "Al-Ashbi",
       "email": "mazen200@my.yorku.ca",
       "account": "mazen200@my.yorku.ca",
-      "status": "Mediated Tentative",
+      "status": "Mediated Approved",
       "location_name": "Markham Library Makerspace",
       "category_name": "3D Printers",
       "item_name": "Prusa MK4S #02 \"Eurydice\"",
