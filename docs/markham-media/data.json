@@ -3,8 +3,8 @@
   "location_name": "Markham Media Lab",
   "template": "media-lab",
   "shift_boundary": "13:00",
-  "fetch_timestamp": "2026-12-20T20:54:26.790741+00:00",
-  "date": "2026-12-20",
+  "fetch_timestamp": "2026-12-21T00:00:59.961989+00:00",
+  "date": "2026-12-21",
   "space_bookings": [
     {
       "bookId": "9a39508432b4",
@@ -29,27 +29,6 @@
     }
   ],
   "equipment_bookings": [
-    {
-      "bookId": "2872eb5a7495",
-      "id": 395653,
-      "eid": 32510,
-      "cid": 8306,
-      "lid": 3432,
-      "fromDate": "2026-12-13T11:00:00-05:00",
-      "toDate": "2026-12-20T17:30:00-05:00",
-      "created": "2026-11-01T22:32:36-05:00",
-      "firstName": "Fiona",
-      "lastName": "Lam",
-      "email": "fional23@yorku.ca",
-      "account": "fional23@yorku.ca",
-      "status": "Cancelled by System",
-      "location_name": "Markham Library Media Creation Studios and Equipment",
-      "category_name": "360 Cameras",
-      "item_name": "Insta360 x4 (8K Action Cam)",
-      "event": null,
-      "barcode": "39007054931100",
-      "cancelled": "2026-12-14T04:02:09+00:00"
-    },
     {
       "bookId": "251afc88df40",
       "id": 411635,
