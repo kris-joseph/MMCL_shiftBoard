@@ -3,7 +3,7 @@
   "location_name": "Markham Media Lab",
   "template": "media-lab",
   "shift_boundary": "13:00",
-  "fetch_timestamp": "2026-12-22T08:20:01.329446+00:00",
+  "fetch_timestamp": "2026-12-22T19:37:49.551781+00:00",
   "date": "2026-12-22",
   "space_bookings": [
     {
@@ -19,12 +19,13 @@
       "lastName": "Krasnenkova",
       "email": "mkras@my.yorku.ca",
       "account": "mkras@my.yorku.ca",
-      "status": "Mediated Approved",
+      "status": "Cancelled by User",
       "location_name": "Markham Library Media Creation Studios and Equipment",
       "category_name": "Video & Photo Studios",
       "item_name": "Video and Photo Studio (Rm 3060H)",
       "event": null,
       "check_in_code": "C5G",
+      "cancelled": "2026-12-22T15:48:41+00:00",
       "exchange_id": "AAMkADdhM2NmYjVhLTg0MWEtNDI5Mi05NjU4LTg5MmM4NzBjMzAyYgBGAAAAAAC5PdeYnXM3SIYuZCMvF6gWBwBH34X_zHuIQZyVVKGzvHhAAAZJ0DptAABH34X_zHuIQZyVVKGzvHhAAAbktVKTAAA="
     },
     {
@@ -49,6 +50,26 @@
     }
   ],
   "equipment_bookings": [
+    {
+      "bookId": "63f28d8487b2",
+      "id": 411198,
+      "eid": 32507,
+      "cid": 7828,
+      "lid": 3432,
+      "fromDate": "2026-12-16T14:22:00-05:00",
+      "toDate": "2026-12-22T10:10:00-05:00",
+      "created": "2026-12-11T12:24:30-05:00",
+      "firstName": "ELIKA",
+      "lastName": "SHAHRAJI",
+      "email": "elika.shahraji@gmail.com",
+      "account": "222457428",
+      "status": "Checked In",
+      "location_name": "Markham Library Media Creation Studios and Equipment",
+      "category_name": "Cameras",
+      "item_name": "Canon EOS R50",
+      "event": null,
+      "barcode": "39007054931597"
+    },
     {
       "bookId": "efc3818e802a",
       "id": 406587,
@@ -88,26 +109,6 @@
       "item_name": "Crucial X10 SSD Drive",
       "event": null,
       "barcode": "39007052957263"
-    },
-    {
-      "bookId": "63f28d8487b2",
-      "id": 411198,
-      "eid": 32507,
-      "cid": 7828,
-      "lid": 3432,
-      "fromDate": "2026-12-16T14:22:00-05:00",
-      "toDate": "2026-12-23T18:30:00-05:00",
-      "created": "2026-12-11T12:24:30-05:00",
-      "firstName": "ELIKA",
-      "lastName": "SHAHRAJI",
-      "email": "elika.shahraji@gmail.com",
-      "account": "222457428",
-      "status": "Checked Out",
-      "location_name": "Markham Library Media Creation Studios and Equipment",
-      "category_name": "Cameras",
-      "item_name": "Canon EOS R50",
-      "event": null,
-      "barcode": "39007054931597"
     },
     {
       "bookId": "ba722ee7c87c",
